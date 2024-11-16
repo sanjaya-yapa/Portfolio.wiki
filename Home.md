@@ -9,4 +9,8 @@ This solution, implemented using the Dynamics 365 Field Services application, st
 **3. Budget Planning and Expense Tracking.**
 This is a solution I developed to track personal expenses and plan budgets effectively. It was implemented using a combination of Power Apps Model-Driven App for managing data and a Canvas App optimized for mobile use, allowing quick and convenient expense entry. Additionally, Power BI was integrated for advanced reporting, enabling detailed insights into past expenses and facilitating future budget planning. This solution provides a comprehensive and user-friendly way to manage personal finances.
 
+## Project Pages
+- [Child Page](Farmers-Club)
+- [Child Page](The-ACME-Mobile-Tyre-Services)
+
 
