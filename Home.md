@@ -1,6 +1,6 @@
 The portfolio page showcases a collection of personal pet projects I have worked on over the past few months. It provides a comprehensive view of my work, including detailed designs, process flows, and the associated source code for each project. Additionally, I have included walkthroughs that explain the functionality, thought process, and implementation strategies behind each project, offering insights into my development approach and technical expertise. Following is the list of Projects.
 
-**1. Farmers Club.**
+**1. - [Child Page](Farmers Club).**
 This is a comprehensive application developed using the Dynamics 365 Customer Services platform. It is designed to manage various aspects of the Farmers Club's operations efficiently. The application supports functionalities such as handling memberships, managing cases related to farmer inquiries or issues, and organizing events tailored for the farming community. Additionally, it includes a user-friendly Customer Facing Portal that allows members to interact with the system directly. Through the portal, farmers can register for memberships, submit cases, participate in events, and access relevant resources, making it a seamless and interactive experience for end-users.
 
 **2. The ACME Mobile Tyre Services.**
